@@ -1,0 +1,17 @@
+[package]
+name = "csv-requoter"
+version = "0.1.0"
+edition = "2021"
+authors = ["Claire Bennett"]
+description = "RFC 4180 CSV requoting CLI"
+license = "MIT"
+
+[lib]
+name = "csvq"
+path = "src/lib.rs"
+
+[[bin]]
+name = "csvq"
+path = "src/main.rs"
+
+[dependencies]
